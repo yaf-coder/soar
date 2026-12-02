@@ -122,7 +122,7 @@ h1 { font-size: clamp(46px, min(8vw, 10vh), 92px); font-weight: 500; line-height
 .invite-head p:not(.ask-line) { color: #c9d5e8; margin-top: 8px; max-width: 34em; }
 .invite .btn { white-space: nowrap; }
 .invite .notify { background: transparent; border-color: #c9d5e8; color: #fff; }
-.sessions { list-style: none; margin: clamp(24px, 3vw, 36px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.sessions { list-style: none; margin: clamp(24px, 3vw, 36px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; max-width: 860px; }
 .session { border-top: 3px solid var(--coral); background: rgba(255, 255, 255, .06); padding: 20px 22px 18px; display: flex; flex-direction: column; gap: 6px; }
 .session .toggle { all: unset; display: flex; flex-direction: column; gap: 6px; cursor: default; }
 .session .toggle:focus-visible { outline: 2px solid var(--coral); outline-offset: 4px; }
@@ -230,38 +230,26 @@ h1 { font-size: clamp(46px, min(8vw, 10vh), 92px); font-weight: 500; line-height
   </div>
 </section>
 
-<!-- State of the Council: three Zoom sessions. Times are stored in UTC in data-start; the script shows each viewer's local time and marks past sessions. -->
+<!-- State of the Council: two Zoom sessions with registration. Times are stored in UTC in data-start; the script shows each viewer's local time and marks past sessions. -->
 <section class="invite" id="webinar">
   <div class="inner">
     <div class="invite-head">
       <div>
         <p class="ask-line">We humbly ask you to join us for</p>
         <h2>The State of the Council</h2>
-        <p>Three sessions on Zoom. Join whichever fits your schedule, hear from the students behind SOAR, and bring your questions.</p>
+        <p>Two sessions on Zoom. Register for whichever fits your schedule, hear from the students behind SOAR, and bring your questions.</p>
       </div>
-      <a class="btn notify" href="https://docs.google.com/forms/d/e/1FAIpQLSc6VM24k6OG_Eb18QbZz6-rW_D-_8MGqMkJ60OZex1qTrxAsA/viewform" target="_blank" rel="noopener">Get notified</a>
     </div>
     <ul class="sessions">
-      <li class="session" data-start="2026-12-02T01:00:00Z">
-        <button class="toggle" type="button" aria-expanded="false">
-          <span class="day">Tuesday, December 1</span>
-          <span class="time">8:00 PM ET <span class="local"></span></span>
-        </button>
-        <div class="more">
-          <a class="btn join" href="https://yale.zoom.us/j/97733957092" target="_blank" rel="noopener">Join on Zoom</a>
-          <p class="cal">Add to calendar: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=The%20State%20of%20the%20Council%20%28Yale%20College%20Council%29&dates=20261202T010000Z/20261202T020000Z&details=Join%20on%20Zoom%3A%20https%3A//yale.zoom.us/j/97733957092%0AMeeting%20ID%3A%20977%203395%207092%0APhone%3A%20203-432-9666%20or%20646%20568%207788%0A%0AHosted%20by%20the%20Yale%20College%20Council.&location=https%3A//yale.zoom.us/j/97733957092" target="_blank" rel="noopener">Google</a> · <a href="events/state-of-the-council-dec-1.ics">Apple / Outlook</a></p>
-          <p class="dial">Meeting ID 977 3395 7092 · Phone 203-432-9666 or 646 568 7788</p>
-        </div>
-      </li>
       <li class="session" data-start="2026-12-05T17:00:00Z">
         <button class="toggle" type="button" aria-expanded="false">
           <span class="day">Saturday, December 5</span>
           <span class="time">12:00 PM ET <span class="local"></span></span>
         </button>
         <div class="more">
-          <a class="btn join" href="https://yale.zoom.us/j/99464833176" target="_blank" rel="noopener">Join on Zoom</a>
-          <p class="cal">Add to calendar: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=The%20State%20of%20the%20Council%20%28Yale%20College%20Council%29&dates=20261205T170000Z/20261205T180000Z&details=Join%20on%20Zoom%3A%20https%3A//yale.zoom.us/j/99464833176%0AMeeting%20ID%3A%20994%206483%203176%0APhone%3A%20203-432-9666%20or%20646%20568%207788%0A%0AHosted%20by%20the%20Yale%20College%20Council.&location=https%3A//yale.zoom.us/j/99464833176" target="_blank" rel="noopener">Google</a> · <a href="events/state-of-the-council-dec-5.ics">Apple / Outlook</a></p>
-          <p class="dial">Meeting ID 994 6483 3176 · Phone 203-432-9666 or 646 568 7788</p>
+          <a class="btn join" href="https://yale.zoom.us/meeting/register/Bsc8YbQxTGaMmrxkXG_OPQ" target="_blank" rel="noopener">Register on Zoom</a>
+          <p class="cal">Zoom emails your join link after you register.</p>
+          <p class="cal">Add to calendar: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=The%20State%20of%20the%20Council%20%28Yale%20College%20Council%29&dates=20261205T170000Z/20261205T180000Z&details=Register%20on%20Zoom%20to%20get%20your%20join%20link%3A%20https%3A//yale.zoom.us/meeting/register/Bsc8YbQxTGaMmrxkXG_OPQ%0A%0AHosted%20by%20the%20Yale%20College%20Council.&location=https%3A//yale.zoom.us/meeting/register/Bsc8YbQxTGaMmrxkXG_OPQ" target="_blank" rel="noopener">Google</a> · <a href="events/state-of-the-council-dec-5.ics">Apple / Outlook</a></p>
         </div>
       </li>
       <li class="session" data-start="2026-12-08T01:00:00Z">
@@ -270,9 +258,9 @@ h1 { font-size: clamp(46px, min(8vw, 10vh), 92px); font-weight: 500; line-height
           <span class="time">8:00 PM ET <span class="local"></span></span>
         </button>
         <div class="more">
-          <a class="btn join" href="https://yale.zoom.us/j/95181472799" target="_blank" rel="noopener">Join on Zoom</a>
-          <p class="cal">Add to calendar: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=The%20State%20of%20the%20Council%20%28Yale%20College%20Council%29&dates=20261208T010000Z/20261208T020000Z&details=Join%20on%20Zoom%3A%20https%3A//yale.zoom.us/j/95181472799%0AMeeting%20ID%3A%20951%208147%202799%0APhone%3A%20203-432-9666%20or%20646%20568%207788%0A%0AHosted%20by%20the%20Yale%20College%20Council.&location=https%3A//yale.zoom.us/j/95181472799" target="_blank" rel="noopener">Google</a> · <a href="events/state-of-the-council-dec-7.ics">Apple / Outlook</a></p>
-          <p class="dial">Meeting ID 951 8147 2799 · Phone 203-432-9666 or 646 568 7788</p>
+          <a class="btn join" href="https://yale.zoom.us/meeting/register/AIwvDmWIRV-C60QPVxDhnA" target="_blank" rel="noopener">Register on Zoom</a>
+          <p class="cal">Zoom emails your join link after you register.</p>
+          <p class="cal">Add to calendar: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=The%20State%20of%20the%20Council%20%28Yale%20College%20Council%29&dates=20261208T010000Z/20261208T020000Z&details=Register%20on%20Zoom%20to%20get%20your%20join%20link%3A%20https%3A//yale.zoom.us/meeting/register/AIwvDmWIRV-C60QPVxDhnA%0A%0AHosted%20by%20the%20Yale%20College%20Council.&location=https%3A//yale.zoom.us/meeting/register/AIwvDmWIRV-C60QPVxDhnA" target="_blank" rel="noopener">Google</a> · <a href="events/state-of-the-council-dec-7.ics">Apple / Outlook</a></p>
         </div>
       </li>
     </ul>
@@ -395,7 +383,7 @@ h1 { font-size: clamp(46px, min(8vw, 10vh), 92px); font-weight: 500; line-height
     if (!a || !window.posthog) return;
     var where = a.id === "donate" ? "floating button" : (a.closest("section") || {}).id || "page";
     if (a.href.indexOf("givecampus.com") > -1) posthog.capture("donate_clicked", { location: where });
-    else if (a.href.indexOf("zoom.us") > -1) posthog.capture("zoom_join_clicked", { session: a.closest(".session").getAttribute("data-start") });
+    else if (a.href.indexOf("zoom.us") > -1) posthog.capture("zoom_register_clicked", { session: a.closest(".session").getAttribute("data-start") });
     else if (a.href.indexOf("calendar.google.com") > -1 || a.href.indexOf(".ics") > -1) posthog.capture("calendar_add_clicked", { session: (a.closest(".session") || {}).getAttribute && a.closest(".session").getAttribute("data-start") });
     else if (a.href.indexOf("matchinggifts.com") > -1) posthog.capture("employer_matching_clicked", { location: where });
     else if (a.href.indexOf("docs.google.com/forms") > -1) posthog.capture("signup_clicked", { location: where });
